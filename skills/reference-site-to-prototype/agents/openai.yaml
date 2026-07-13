@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference Site to Prototype"
+  short_description: "Turn reference insight into a branded prototype"
+  default_prompt: "Use $reference-site-to-prototype to study this reference website and adapt its design and motion principles into my product."

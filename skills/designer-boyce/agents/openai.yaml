@@ -1,0 +1,7 @@
+interface:
+  display_name: "Designer Boyce"
+  short_description: "Boyce's design method and case intake"
+  default_prompt: "Use $designer-boyce to apply, review, harvest, or turn a real UI case into an Effect Library entry."
+
+policy:
+  allow_implicit_invocation: true
